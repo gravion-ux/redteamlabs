@@ -2,6 +2,9 @@
 
 # RedTeam Labs
 
+[![CI](https://github.com/gravion-ux/redteamlabs/actions/workflows/ci.yml/badge.svg)](https://github.com/gravion-ux/redteamlabs/actions/workflows/ci.yml) [![CodeQL](https://github.com/gravion-ux/redteamlabs/actions/workflows/codeql.yml/badge.svg)](https://github.com/gravion-ux/redteamlabs/actions/workflows/codeql.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+
 Three local WordPress labs (ports **8080 / 8081 / 8082**) packaged as a
 reproducible setup for humans and AI agents. Built and maintained by
 **Priyanshu Kumar Thakur**.
@@ -61,3 +64,24 @@ python3 -m pytest tests/test_web.py -q
 ## License
 
 MIT — Priyanshu Kumar Thakur
+
+## Scope and limitations
+
+- Local labs only: the rigs bind to localhost ports for authorised
+  plugin and vulnerability research in an isolated environment.
+- Requires a systemd host for the managed units; the web dashboard and
+  CLI health checks work anywhere Python 3 runs.
+- Nothing here tests third-party sites; targets are installed into the
+  labs and exercised locally.
+
+## Tests
+
+```bash
+pytest
+```
+
+## Development
+
+CI and CodeQL run on every push and pull request. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and
+[SECURITY.md](SECURITY.md) for the security policy.
