@@ -6,7 +6,7 @@
 
 
 Three local WordPress labs (ports **8080 / 8081 / 8082**) packaged as a
-reproducible setup for humans and AI agents. Built and maintained by
+reproducible setup for humans and security researchers. Built and maintained by
 **Priyanshu Kumar Thakur**.
 
 ## Layout
@@ -33,7 +33,7 @@ sudo ./install.sh
 python3 web/server.py     # http://127.0.0.1:8090
 ```
 
-## For AI agents
+## For security researchers
 
 - The CLI prints stable `key=value` lines (`lab1 port=8080 status=up http=200`)
   and never prompts interactively.
@@ -85,3 +85,21 @@ pytest
 CI and CodeQL run on every push and pull request. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and
 [SECURITY.md](SECURITY.md) for the security policy.
+
+## Lab roles and operating rhythm
+
+| Lab | Port | Role |
+|---|---|---|
+| Lab-1 | 8080 | Low-crowd all-platform queue |
+| Lab-2 | 8081 | Big-platform queue |
+| Lab-3 | 8082 | Goodwill vendor-hunt lab |
+
+- Four fresh target steps per lab per run; labs never sit empty.
+- No-repeat registry: a target+version already checked is never checked again. A new version counts as fresh.
+- Dedupe-first before drafting any report.
+
+## Protector rules
+
+- Local lab only. Never test live sites from these labs.
+- Private disclosure drafts only. No harm, no financial loss.
+- See [docs/OPERATIONS.md](docs/OPERATIONS.md) for hard-won operations lessons.
